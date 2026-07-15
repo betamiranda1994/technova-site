@@ -8,7 +8,6 @@
 
     /* Bundler mode */
     "moduleResolution": "bundler",
-    "allowImportsWithoutExtension": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
