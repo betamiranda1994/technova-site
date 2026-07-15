@@ -1,11 +1,10 @@
 import React, { useEffect } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { Calendar, User, Clock, ArrowLeft, ChevronRight } from 'lucide-react';
 import { BLOG_POSTS } from '../utils/data';
 
 export const BlogDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
-  const navigate = useNavigate();
   const post = BLOG_POSTS.find((p) => p.id === id);
 
   // Scroll to top on load or ID change

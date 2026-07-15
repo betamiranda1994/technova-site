@@ -1,16 +1,15 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  ArrowUpRight, 
-  MessageSquare, 
-  Check, 
-  Mail, 
-  Phone, 
-  MapPin, 
-  ChevronDown, 
+import {
+  ArrowUpRight,
+  MessageSquare,
+  Check,
+  Mail,
+  Phone,
+  MapPin,
+  ChevronDown,
   ChevronUp,
-  X,
-  FileText
+  X
 } from 'lucide-react';
 import { Button } from '../components/Button';
 import { SectionHeader } from '../components/SectionHeader';
